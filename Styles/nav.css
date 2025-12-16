@@ -5,6 +5,7 @@ nav {
   align-items: center;
 
   padding-block: 20px;
+  font: var(--text);
 }
 
 nav ul {
